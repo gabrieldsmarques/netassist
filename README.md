@@ -2,7 +2,7 @@
 
 Projeto final da disciplina: aplicação baseada em agente inteligente (Python + LangChain).
 
-- **Aplicação publicada:** https://SEU-APP.onrender.com  <!-- trocar após o deploy -->
+- **Aplicação publicada:** https://netassist-m74a.onrender.com/
 - **Repositório:** https://github.com/gabrieldsmarques/netassist
 - **Integrantes:** Gabriel da Silva Marques e Luís Felipe Andrade Dias
 
@@ -125,7 +125,7 @@ lançar exceções.
 **Windows (PowerShell):**
 
 ```powershell
-git clone https://github.com/SEU-USUARIO/netassist.git
+git clone https://github.com/gabrieldsmarques/netassist.git
 cd netassist
 py -m venv venv
 .\venv\Scripts\Activate.ps1
